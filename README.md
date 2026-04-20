@@ -2,10 +2,11 @@
 
 ## 📌 Project Overview
 
-This project demonstrates the use of **Column Transformer** to preprocess a COVID toy dataset. Different transformations were applied to numerical and categorical columns in a single pipeline, making the preprocessing step efficient and organized.
-First I have shown the normal way peforming transformation then futher done all the same things using column transformer.
----
+This project demonstrates the use of Column Transformer to preprocess a COVID toy dataset. Different transformations were applied to numerical and categorical columns in a single pipeline, making the preprocessing step efficient and organized.
 
+Additionally, the project first shows the traditional (manual) way of performing preprocessing, and then implements the same transformations using Column Transformer for better efficiency and scalability.
+
+---
 ## 🎯 Objectives
 
 * To apply different preprocessing techniques on different columns
